@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfólio profissional — cantora e professora de música. Aulas, projetos musicais e contato." />
+  <title>Portfólio | Professora & Cantora</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="hero-overrides.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+
+  <button class="sidebar-toggle" id="sidebarToggle" aria-controls="sidebar" aria-expanded="false"
+    aria-label="Abrir menu">
+    <span class="hamburger" aria-hidden="true"></span>
+  </button>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside id="sidebar" class="sidebar" aria-label="Navegação principal">
+    <nav class="nav-area">
+      <div class="sidebar-top">
+        <img class="profile-thumb" src="storage/private/Section-Sobre.png" alt="Foto da artista" loading="lazy">
+        <h2 class="sidebar-name">Landa</h2>
+        <div class="sidebar-social">
+          <a href="https://www.instagram.com/landa_pinheirot/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="Spotify"><i class="bi bi-spotify"></i></a>
+        </div>
+      </div>
+
+      <ul class="menu">
+        <li>
+          <a href="#sobre">
+            <i class="bi bi-person"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li>
+          <a href="#musica">
+            <i class="bi bi-music-note-beamed"></i>
+            <span>Música</span>
+          </a>
+        </li>
+        <li>
+          <a href="#aulas">
+            <i class="bi bi-book"></i>
+            <span>Aulas</span>
+          </a>
+        </li>
+        <li>
+          <a href="#galeria">
+            <i class="bi bi-images"></i>
+            <span>Galeria</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contato">
+            <i class="bi bi-envelope"></i>
+            <span>Contato</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main id="main" class="main-content">
+    <section class="hero">
+      <div class="hero-figure">
+        <div class="container hero-content">
+          <h1 class="reveal">
+            Música como linguagem.<br>
+            Ensino como propósito.
+          </h1>
+
+          <p class="hero-sub reveal">
+            Professora e cantora — aulas particulares, projetos musicais e apresentações.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn-primary" href="#musica">Ouvir agora</a>
+            <a class="btn-ghost" href="#aulas">Ver aulas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section reveal">
+      <div class="container sobre">
+        <img class="reveal" src="storage/private/Section-Sobre.png" alt="Retrato profissional de Landa" loading="lazy">
+        <div class="reveal">
+          <h3>Sobre</h3>
+          <p>
+            Breve apresentação profissional. Experiência como cantora e professora,
+            estilos musicais e filosofia de ensino.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="musica" class="section alt reveal">
+      <div class="container">
+        <h3 class="reveal">Música</h3>
+        <p class="reveal">Alguns trabalhos, vídeos ou links para plataformas musicais.</p>
+
+        <div class="cards">
+          <article class="card reveal">Projeto Musical 1</article>
+          <article class="card reveal">Projeto Musical 2</article>
+          <article class="card reveal">Projeto Musical 3</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aulas" class="section reveal">
+      <div class="container">
+        <h3 class="reveal">Aulas</h3>
+        <p class="reveal">Aqui fica as aulas que você dá</p>
+      </div>
+    </section>
+
+    <section id="galeria" class="section alt reveal">
+      <div class="container">
+        <h3 class="reveal">Galeria</h3>
+        <div class="galeria">
+          <img class="reveal" src="storage/private/Section-Sobre.png" alt="Foto artística 1" loading="lazy">
+          <img class="reveal" src="storage/private/Section-Sobre.png" alt="Foto artística 2" loading="lazy">
+          <img class="reveal" src="storage/private/Section-Sobre.png" alt="Foto artística 3" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section reveal">
+      <div class="container contato">
+        <h3 class="reveal">Contato</h3>
+        <p class="reveal">Email: <a href="mailto:contato@exemplo.com">contato@exemplo.com</a></p>
+        <p class="reveal">Ou use o <a href="#form">formulário</a> para contrato</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 • Portfólio Profissional</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
